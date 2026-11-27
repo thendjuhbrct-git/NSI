@@ -112,7 +112,7 @@ assert ajouter_parite([0, 1, 0, 0, 0, 0, 1, 1]) == [0, 1, 0, 0, 0, 0, 1, 1, 1]
 assert verifier_parite([0, 1, 0, 0, 0, 0, 0, 1, 0]) == True
 assert verifier_parite([0, 1, 0, 0, 0, 0, 0, 1, 1]) == False
 
-# BONUS : Code écrit par Thibault
+# BONUS
 def xor(a: int, b: int) -> int:
     '''Fonction écrite par Antoine'''
     return (a or b) and not (a and b)
