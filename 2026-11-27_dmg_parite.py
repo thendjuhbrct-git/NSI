@@ -124,6 +124,6 @@ def parite_2D(str_bits_avec_parite):
         v=0
         for l in str_bits_avec_parite:
             v=v+l[k]
-        bits_2D.append(int(est_pair(v)))
+        bits_2D.append(int(not est_pair(v)))
     str_bits_avec_parite.append(bits_2D)
     return str_bits_avec_parite
